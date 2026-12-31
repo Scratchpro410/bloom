@@ -1,0 +1,2 @@
+BLOOM V0.4 — interface mobile
+Accueil avec compteur de pas manuel, navigation basse, calendrier, objectifs, bibliothèque visuelle et fiches culturelles recto-verso. Les données restent locales au navigateur. Le compteur de pas n'est pas encore connecté à une montre : l'intégration Health Connect sera une étape ultérieure.
